@@ -29,6 +29,7 @@ class TableView extends Component {
   }
 
   render() {
+    debugger
     const data = this.props.data
     const headTitleMap = {
       platform: 'Name', 
